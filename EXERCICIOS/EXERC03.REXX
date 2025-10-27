@@ -1,0 +1,11 @@
+/*....REXX....*/
+/* --- LOS--- */
+
+DADOS. = ""
+CARGO. = ""
+
+CARGO.ANA = "ALMOXARIFE"
+CARGO.BRUNO = "RH"
+CARGO.CARLA = "ADMINISTRATIVO"
+
+SAY CARGO.BRUNO

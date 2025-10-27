@@ -1,0 +1,34 @@
+/*....REXX....*/
+/* --- LOS--- */
+
+PULL NOME1 NOME2
+SAY NOME1 || NOME2
+SAY NOME1 NOME2
+SAY " DIGITE UM NOME "
+ PULL NOME
+SAY "DIGITE O SALDO"
+ PULL SALDO
+
+SAY "BONIFICAÇÃO POR DESEMPENHO"
+SOMA = SALDO + 500
+SAY SOMA
+SAY "----------------------------"
+SAY " "
+
+SAY " IMPOSTOS"
+SUBTRACAO = SOMA - 200
+SAY SUBTRACAO
+SAY "----------------------------"
+SAY " "
+
+SAY "MULTIPLICAÇÃO DE PATRIMONIO"
+MULTIPLICACAO = SUBTRACAO * 2
+SAY MULTIPLICACAO
+SAY "----------------------------"
+SAY " "
+
+SAY "DIVISÃO"
+DIVISAO = MULTIPLICACAO / 3
+SAY DIVISAO
+SAY "----------------------------"
+SAY " "

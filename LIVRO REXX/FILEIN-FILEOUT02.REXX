@@ -1,0 +1,12 @@
+/*....REXX....*/
+/* --- LOS--- */
+/* EXEMPLO DE FILEIN/FILEOUT POR CARACTER */
+
+PARSE ARG FILEIN FILEOUT .
+OUT_STRING = ""
+
+DO J = 1 WHILE CHARS(FILEIN) > 0
+    OUT_STRING = " " c2x(charin(filein))
+    call CHAROUT , OUT_STRING
+    call CHAROUT FILEOUT, OUT_STRING
+END

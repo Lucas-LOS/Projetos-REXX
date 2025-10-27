@@ -1,0 +1,10 @@
+/*....REXX....*/
+/* --- LOS--- */
+/* EXEMPLO DE DO WHILE */
+
+CONTADOR = 1
+
+DO WHILE CONTADOR <= 5
+    SAY "CONTADOR ESTÁ EM:" CONTADOR
+    CONTADOR = CONTADOR + 1
+END
